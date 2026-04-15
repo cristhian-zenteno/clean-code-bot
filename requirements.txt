@@ -1,0 +1,6 @@
+# Install from the repository root (Python 3.10+):
+#   pip install -r requirements.txt
+#
+# This editable install pulls runtime and dev dependencies from pyproject.toml
+# (click, groq, python-dotenv, pytest) and registers the `clean-code-bot` CLI.
+-e ".[dev]"
