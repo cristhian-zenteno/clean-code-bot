@@ -10,10 +10,30 @@ CLI tool that reads a source file, asks a Groq-hosted model to analyze it with a
    python -m venv .venv
    ```
 
-2. Activate it (Windows PowerShell):
+   On **macOS** or **Linux**, use `python3` if `python` is not available:
+
+   ```bash
+   python3 -m venv .venv
+   ```
+
+2. Activate the virtual environment:
+
+   **macOS / Linux** (bash, zsh):
+
+   ```bash
+   source .venv/bin/activate
+   ```
+
+   **Windows (PowerShell)**:
 
    ```powershell
    .\.venv\Scripts\Activate.ps1
+   ```
+
+   **Windows (Command Prompt)**:
+
+   ```cmd
+   .venv\Scripts\activate.bat
    ```
 
 3. Install the package (either command is equivalent):
@@ -27,6 +47,18 @@ CLI tool that reads a source file, asks a Groq-hosted model to analyze it with a
    ```
 
 4. Copy `.env.example` to `.env` and set `GROQ_API_KEY` from [Groq Console](https://console.groq.com/keys).
+
+   **macOS / Linux:**
+
+   ```bash
+   cp .env.example .env
+   ```
+
+   **Windows (PowerShell or Command Prompt):**
+
+   ```powershell
+   copy .env.example .env
+   ```
 
 ## Usage
 
